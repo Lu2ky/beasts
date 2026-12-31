@@ -1,0 +1,58 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "alive": "false"
+   },
+   "apply": [
+    {
+     "model": "beasts:block/ash_layer"
+    },
+    {
+     "model": "beasts:block/ash_layer",
+     "y": 90
+    },
+    {
+     "model": "beasts:block/ash_layer",
+     "y": 180
+    },
+    {
+     "model": "beasts:block/ash_layer",
+     "y": 270
+    }
+   ]
+  },
+  {
+   "when": {
+    "alive": "true"
+   },
+   "apply": {
+    "model": "minecraft:block/pink_petals_1"
+   }
+  },
+  {
+   "when": {
+    "alive": "true"
+   },
+   "apply": {
+    "model": "minecraft:block/pink_petals_2"
+   }
+  },
+  {
+   "when": {
+    "alive": "true"
+   },
+   "apply": {
+    "model": "minecraft:block/pink_petals_3"
+   }
+  },
+  {
+   "when": {
+    "alive": "true"
+   },
+   "apply": {
+    "model": "minecraft:block/pink_petals_4"
+   }
+  }
+ ]
+}

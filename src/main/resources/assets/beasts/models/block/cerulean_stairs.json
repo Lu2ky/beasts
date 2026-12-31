@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/stairs",
+ "textures": {
+  "bottom": "beasts:block/cerulean_planks",
+  "side": "beasts:block/cerulean_planks",
+  "top": "beasts:block/cerulean_planks"
+ }
+}

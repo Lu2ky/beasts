@@ -1,0 +1,100 @@
+{
+ "variants": {
+  "facing=north,subject=0,alive=false": {
+   "model": "beasts:block/childs_drawing_0",
+   "y": 0
+  },
+  "facing=north,subject=0,alive=true": {
+   "model": "beasts:block/childs_drawing_0_alive",
+   "y": 0
+  },
+  "facing=north,subject=1,alive=false": {
+   "model": "beasts:block/childs_drawing_1",
+   "y": 0
+  },
+  "facing=north,subject=1,alive=true": {
+   "model": "beasts:block/childs_drawing_1_alive",
+   "y": 0
+  },
+  "facing=north,subject=2,alive=false": {
+   "model": "beasts:block/childs_drawing_2",
+   "y": 0
+  },
+  "facing=north,subject=2,alive=true": {
+   "model": "beasts:block/childs_drawing_2_alive",
+   "y": 0
+  },
+  "facing=east,subject=0,alive=false": {
+   "model": "beasts:block/childs_drawing_0",
+   "y": 90
+  },
+  "facing=east,subject=0,alive=true": {
+   "model": "beasts:block/childs_drawing_0_alive",
+   "y": 90
+  },
+  "facing=east,subject=1,alive=false": {
+   "model": "beasts:block/childs_drawing_1",
+   "y": 90
+  },
+  "facing=east,subject=1,alive=true": {
+   "model": "beasts:block/childs_drawing_1_alive",
+   "y": 90
+  },
+  "facing=east,subject=2,alive=false": {
+   "model": "beasts:block/childs_drawing_2",
+   "y": 90
+  },
+  "facing=east,subject=2,alive=true": {
+   "model": "beasts:block/childs_drawing_2_alive",
+   "y": 90
+  },
+  "facing=south,subject=0,alive=false": {
+   "model": "beasts:block/childs_drawing_0",
+   "y": 180
+  },
+  "facing=south,subject=0,alive=true": {
+   "model": "beasts:block/childs_drawing_0_alive",
+   "y": 180
+  },
+  "facing=south,subject=1,alive=false": {
+   "model": "beasts:block/childs_drawing_1",
+   "y": 180
+  },
+  "facing=south,subject=1,alive=true": {
+   "model": "beasts:block/childs_drawing_1_alive",
+   "y": 180
+  },
+  "facing=south,subject=2,alive=false": {
+   "model": "beasts:block/childs_drawing_2",
+   "y": 180
+  },
+  "facing=south,subject=2,alive=true": {
+   "model": "beasts:block/childs_drawing_2_alive",
+   "y": 180
+  },
+  "facing=west,subject=0,alive=false": {
+   "model": "beasts:block/childs_drawing_0",
+   "y": 270
+  },
+  "facing=west,subject=0,alive=true": {
+   "model": "beasts:block/childs_drawing_0_alive",
+   "y": 270
+  },
+  "facing=west,subject=1,alive=false": {
+   "model": "beasts:block/childs_drawing_1",
+   "y": 270
+  },
+  "facing=west,subject=1,alive=true": {
+   "model": "beasts:block/childs_drawing_1_alive",
+   "y": 270
+  },
+  "facing=west,subject=2,alive=false": {
+   "model": "beasts:block/childs_drawing_2",
+   "y": 270
+  },
+  "facing=west,subject=2,alive=true": {
+   "model": "beasts:block/childs_drawing_2_alive",
+   "y": 270
+  }
+ }
+}

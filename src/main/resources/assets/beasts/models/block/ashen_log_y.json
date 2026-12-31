@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column_uv_locked_y",
+ "textures": {
+  "end": "beasts:block/ashen_log_top",
+  "side": "beasts:block/ashen_log"
+ }
+}

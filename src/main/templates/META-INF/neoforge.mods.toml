@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "${mod_license}"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+logoFile = "beasts_logo.png"
+logoBlur = false
+credits = "Built with GeckoLib. Orchestra samples: VSCO 2 Community Edition by Versilian Studios (CC0). Voices made with ElevenLabs."
+description = '''
+There used to be fairies here. Now it is just ash, and a tree you can see from anywhere in the forest. Someone lives in it.
+'''
+
+[[mixins]]
+config = "beasts.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neo_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "geckolib"
+type = "required"
+versionRange = "[4.9.6,)"
+ordering = "NONE"
+side = "BOTH"

@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "in_use=false,facing=north": {
+   "model": "beasts:block/sharpening_table"
+  },
+  "in_use=true,facing=north": {
+   "model": "beasts:block/sharpening_table_in_use"
+  },
+  "in_use=false,facing=east": {
+   "model": "beasts:block/sharpening_table",
+   "y": 90
+  },
+  "in_use=true,facing=east": {
+   "model": "beasts:block/sharpening_table_in_use",
+   "y": 90
+  },
+  "in_use=false,facing=south": {
+   "model": "beasts:block/sharpening_table",
+   "y": 180
+  },
+  "in_use=true,facing=south": {
+   "model": "beasts:block/sharpening_table_in_use",
+   "y": 180
+  },
+  "in_use=false,facing=west": {
+   "model": "beasts:block/sharpening_table",
+   "y": 270
+  },
+  "in_use=true,facing=west": {
+   "model": "beasts:block/sharpening_table_in_use",
+   "y": 270
+  }
+ }
+}

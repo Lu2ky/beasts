@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "beasts:block/cerulean_slab"
+  },
+  "type=double": {
+   "model": "beasts:block/cerulean_planks"
+  },
+  "type=top": {
+   "model": "beasts:block/cerulean_slab_top"
+  }
+ }
+}

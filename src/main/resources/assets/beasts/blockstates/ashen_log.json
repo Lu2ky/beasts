@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "axis=x,alive=false": {
+   "model": "beasts:block/ashen_log",
+   "x": 90,
+   "y": 90
+  },
+  "axis=x,alive=true": {
+   "model": "beasts:block/ashen_log_alive",
+   "x": 90,
+   "y": 90
+  },
+  "axis=y,alive=false": {
+   "model": "beasts:block/ashen_log"
+  },
+  "axis=y,alive=true": {
+   "model": "beasts:block/ashen_log_alive"
+  },
+  "axis=z,alive=false": {
+   "model": "beasts:block/ashen_log",
+   "x": 90
+  },
+  "axis=z,alive=true": {
+   "model": "beasts:block/ashen_log_alive",
+   "x": 90
+  }
+ }
+}

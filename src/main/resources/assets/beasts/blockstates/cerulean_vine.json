@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "tip=false": {
+   "model": "beasts:block/cerulean_vine"
+  },
+  "tip=true": {
+   "model": "beasts:block/cerulean_vine_tip"
+  }
+ }
+}

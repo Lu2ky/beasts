@@ -1,0 +1,31 @@
+{
+ "variants": {
+  "shade=0": [
+   {
+    "model": "beasts:block/giant_petal_0"
+   },
+   {
+    "model": "beasts:block/giant_petal_0",
+    "y": 90
+   }
+  ],
+  "shade=1": [
+   {
+    "model": "beasts:block/giant_petal_1"
+   },
+   {
+    "model": "beasts:block/giant_petal_1",
+    "y": 90
+   }
+  ],
+  "shade=2": [
+   {
+    "model": "beasts:block/giant_petal_2"
+   },
+   {
+    "model": "beasts:block/giant_petal_2",
+    "y": 90
+   }
+  ]
+ }
+}

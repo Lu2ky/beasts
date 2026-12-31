@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "beasts:block/stripped_cerulean_log_x"
+  },
+  "axis=y": {
+   "model": "beasts:block/stripped_cerulean_log_y"
+  },
+  "axis=z": {
+   "model": "beasts:block/stripped_cerulean_log_z"
+  }
+ }
+}

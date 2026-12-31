@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column_uv_locked_x",
+ "textures": {
+  "end": "beasts:block/cerulean_log_top",
+  "side": "beasts:block/cerulean_log"
+ }
+}

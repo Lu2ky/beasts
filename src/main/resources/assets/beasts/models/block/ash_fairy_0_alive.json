@@ -1,0 +1,8 @@
+{
+ "parent": "beasts:block/ash_fairy_0",
+ "render_type": "minecraft:translucent",
+ "textures": {
+  "0": "beasts:block/ash_fairy_alive",
+  "particle": "beasts:block/ash_fairy_alive"
+ }
+}

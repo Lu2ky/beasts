@@ -1,0 +1,210 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "alive": "false"
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch"
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "false"
+     },
+     {
+      "north": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm"
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "false"
+     },
+     {
+      "east": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "false"
+     },
+     {
+      "south": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "false"
+     },
+     {
+      "west": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "false"
+     },
+     {
+      "up": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "false"
+     },
+     {
+      "down": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm",
+    "x": 90
+   }
+  },
+  {
+   "when": {
+    "alive": "true"
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_alive"
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "true"
+     },
+     {
+      "north": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm_alive"
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "true"
+     },
+     {
+      "east": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm_alive",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "true"
+     },
+     {
+      "south": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm_alive",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "true"
+     },
+     {
+      "west": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm_alive",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "true"
+     },
+     {
+      "up": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm_alive",
+    "x": 270
+   }
+  },
+  {
+   "when": {
+    "AND": [
+     {
+      "alive": "true"
+     },
+     {
+      "down": "true"
+     }
+    ]
+   },
+   "apply": {
+    "model": "beasts:block/ashen_branch_arm_alive",
+    "x": 90
+   }
+  }
+ ]
+}

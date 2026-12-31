@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/inner_stairs",
+ "textures": {
+  "bottom": "beasts:block/ashen_planks",
+  "side": "beasts:block/ashen_planks",
+  "top": "beasts:block/ashen_planks"
+ }
+}

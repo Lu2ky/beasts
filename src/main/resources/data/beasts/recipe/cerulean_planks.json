@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "group": "planks",
+ "ingredients": [
+  {
+   "tag": "beasts:cerulean_logs"
+  }
+ ],
+ "result": {
+  "count": 4,
+  "id": "beasts:cerulean_planks"
+ }
+}

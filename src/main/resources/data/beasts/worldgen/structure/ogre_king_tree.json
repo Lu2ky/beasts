@@ -1,0 +1,15 @@
+{
+ "type": "beasts:ogre_king_tree",
+ "biomes": "beasts:dead_fairy_forest",
+ "spawn_overrides": {
+  "monster": {
+   "bounding_box": "full",
+   "spawns": []
+  }
+ },
+ "step": "top_layer_modification",
+ "terrain_adaptation": "none",
+ "birthplace": "#beasts:has_structure/ogre_king_tree",
+ "dead": "beasts:dead_fairy_forest",
+ "alive": "beasts:fairy_forest"
+}

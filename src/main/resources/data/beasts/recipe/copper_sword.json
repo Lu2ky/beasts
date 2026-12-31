@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "C",
+  "C",
+  "P"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:copper_ingot"
+  },
+  "P": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "beasts:copper_sword",
+  "count": 1
+ }
+}

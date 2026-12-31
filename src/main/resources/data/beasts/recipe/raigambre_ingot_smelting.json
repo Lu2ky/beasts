@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:smelting",
+ "category": "misc",
+ "group": "lingote_raigambre",
+ "ingredient": {
+  "item": "beasts:raw_raigambre"
+ },
+ "result": {
+  "id": "beasts:raigambre_ingot"
+ },
+ "experience": 2.0,
+ "cookingtime": 200
+}

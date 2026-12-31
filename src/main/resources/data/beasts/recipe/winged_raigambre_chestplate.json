@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:smithing_transform",
+ "template": {
+  "item": "beasts:raigambre_ingot"
+ },
+ "base": {
+  "item": "beasts:raigambre_chestplate"
+ },
+ "addition": {
+  "item": "beasts:fairy_king_membrane"
+ },
+ "result": {
+  "id": "beasts:winged_raigambre_chestplate",
+  "count": 1
+ }
+}

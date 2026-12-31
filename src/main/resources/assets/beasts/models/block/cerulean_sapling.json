@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cross",
+ "textures": {
+  "cross": "beasts:block/cerulean_sapling"
+ },
+ "render_type": "minecraft:cutout"
+}

@@ -1,0 +1,38 @@
+{
+ "variants": {
+  "alive=false": [
+   {
+    "model": "beasts:block/ash_soil"
+   },
+   {
+    "model": "beasts:block/ash_soil",
+    "y": 90
+   },
+   {
+    "model": "beasts:block/ash_soil",
+    "y": 180
+   },
+   {
+    "model": "beasts:block/ash_soil",
+    "y": 270
+   }
+  ],
+  "alive=true": [
+   {
+    "model": "minecraft:block/dirt"
+   },
+   {
+    "model": "minecraft:block/dirt",
+    "y": 90
+   },
+   {
+    "model": "minecraft:block/dirt",
+    "y": 180
+   },
+   {
+    "model": "minecraft:block/dirt",
+    "y": 270
+   }
+  ]
+ }
+}

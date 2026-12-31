@@ -1,0 +1,736 @@
+{
+ "entity.ogre_king.idle": {
+  "subtitle": "subtitles.entity.ogre_king.idle",
+  "sounds": [
+   "beasts:ogre_king/idle1",
+   "beasts:ogre_king/idle2"
+  ]
+ },
+ "entity.ogre_king.roar": {
+  "subtitle": "subtitles.entity.ogre_king.roar",
+  "sounds": [
+   "beasts:ogre_king/roar1",
+   "beasts:ogre_king/roar2"
+  ]
+ },
+ "entity.ogre_king.hurt": {
+  "subtitle": "subtitles.entity.ogre_king.hurt",
+  "sounds": [
+   "beasts:ogre_king/hurt1",
+   "beasts:ogre_king/hurt2"
+  ]
+ },
+ "entity.ogre_king.death": {
+  "subtitle": "subtitles.entity.ogre_king.death",
+  "sounds": [
+   "beasts:ogre_king/death"
+  ]
+ },
+ "entity.ogre_king.step": {
+  "subtitle": "subtitles.entity.ogre_king.step",
+  "sounds": [
+   "beasts:ogre_king/step1",
+   "beasts:ogre_king/step2"
+  ]
+ },
+ "entity.ogre_king.punch": {
+  "subtitle": "subtitles.entity.ogre_king.punch",
+  "sounds": [
+   "beasts:ogre_king/punch"
+  ]
+ },
+ "entity.dragon.roar": {
+  "subtitle": "subtitles.entity.dragon.roar",
+  "sounds": [
+   "beasts:dragon/roar1",
+   "beasts:dragon/roar2"
+  ]
+ },
+ "entity.dragon.hurt": {
+  "subtitle": "subtitles.entity.dragon.hurt",
+  "sounds": [
+   "beasts:dragon/hurt1",
+   "beasts:dragon/hurt2"
+  ]
+ },
+ "entity.dragon.death": {
+  "subtitle": "subtitles.entity.dragon.death",
+  "sounds": [
+   "beasts:dragon/death"
+  ]
+ },
+ "entity.dragon.flap": {
+  "subtitle": "subtitles.entity.dragon.flap",
+  "sounds": [
+   "beasts:dragon/flap"
+  ]
+ },
+ "entity.dragon.step": {
+  "subtitle": "subtitles.entity.dragon.step",
+  "sounds": [
+   "beasts:dragon/step1",
+   "beasts:dragon/step2"
+  ]
+ },
+ "entity.dragon.fire": {
+  "subtitle": "subtitles.entity.dragon.fire",
+  "sounds": [
+   "beasts:dragon/fire"
+  ]
+ },
+ "entity.dragon.idle": {
+  "subtitle": "subtitles.entity.dragon.idle",
+  "sounds": [
+   "beasts:dragon/idle"
+  ]
+ },
+ "entity.dragon.bite": {
+  "subtitle": "subtitles.entity.dragon.bite",
+  "sounds": [
+   "beasts:dragon/bite"
+  ]
+ },
+ "entity.ogre_king.stomp": {
+  "subtitle": "subtitles.entity.ogre_king.stomp",
+  "sounds": [
+   "beasts:ogre_king/stomp"
+  ]
+ },
+ "entity.ogre_king.smash": {
+  "subtitle": "subtitles.entity.ogre_king.smash",
+  "sounds": [
+   "beasts:ogre_king/smash"
+  ]
+ },
+ "entity.ogre_king.sweep": {
+  "subtitle": "subtitles.entity.ogre_king.sweep",
+  "sounds": [
+   "beasts:ogre_king/sweep"
+  ]
+ },
+ "entity.ogre_king.charge": {
+  "subtitle": "subtitles.entity.ogre_king.charge",
+  "sounds": [
+   "beasts:ogre_king/charge"
+  ]
+ },
+ "entity.ogre_king.clash": {
+  "subtitle": "subtitles.entity.ogre_king.clash",
+  "sounds": [
+   "beasts:ogre_king/clash"
+  ]
+ },
+ "music.ogre_king": {
+  "sounds": [
+   {
+    "name": "beasts:music/ogre_king",
+    "stream": true,
+    "volume": 0.62
+   }
+  ]
+ },
+ "music.ogre_king_fury": {
+  "sounds": [
+   {
+    "name": "beasts:music/ogre_king_fury",
+    "stream": true,
+    "volume": 0.62
+   }
+  ]
+ },
+ "music.cocoon": {
+  "sounds": [
+   {
+    "name": "beasts:music/cocoon",
+    "stream": true,
+    "volume": 0.62
+   }
+  ]
+ },
+ "music.reborn_king": {
+  "sounds": [
+   {
+    "name": "beasts:music/reborn_king",
+    "stream": true,
+    "volume": 0.62
+   }
+  ]
+ },
+ "music.reborn_king_fury": {
+  "sounds": [
+   {
+    "name": "beasts:music/reborn_king_fury",
+    "stream": true,
+    "volume": 0.62
+   }
+  ]
+ },
+ "music.victory": {
+  "sounds": [
+   {
+    "name": "beasts:music/victory",
+    "stream": true,
+    "volume": 0.62
+   }
+  ]
+ },
+ "music.danger": {
+  "sounds": [
+   {
+    "name": "beasts:music/danger",
+    "stream": true,
+    "volume": 0.85
+   }
+  ]
+ },
+ "music.transition": {
+  "sounds": [
+   {
+    "name": "beasts:music/transition",
+    "volume": 0.5,
+    "preload": true
+   }
+  ]
+ },
+ "music.cutoff": {
+  "sounds": [
+   {
+    "name": "beasts:music/cutoff",
+    "volume": 0.7,
+    "preload": true
+   }
+  ]
+ },
+ "entity.reborn_king.idle": {
+  "subtitle": "subtitles.entity.reborn_king.idle",
+  "sounds": [
+   "beasts:reborn_king/idle"
+  ]
+ },
+ "entity.reborn_king.hurt": {
+  "subtitle": "subtitles.entity.reborn_king.hurt",
+  "sounds": [
+   "beasts:reborn_king/hurt1",
+   "beasts:reborn_king/hurt2"
+  ]
+ },
+ "entity.reborn_king.death": {
+  "subtitle": "subtitles.entity.reborn_king.death",
+  "sounds": [
+   "beasts:reborn_king/death"
+  ]
+ },
+ "entity.reborn_king.teleport": {
+  "subtitle": "subtitles.entity.reborn_king.teleport",
+  "sounds": [
+   "beasts:reborn_king/teleport"
+  ]
+ },
+ "entity.reborn_king.reshape": {
+  "subtitle": "subtitles.entity.reborn_king.reshape",
+  "sounds": [
+   "beasts:reborn_king/reshape"
+  ]
+ },
+ "entity.reborn_king.rebirth": {
+  "subtitle": "subtitles.entity.reborn_king.rebirth",
+  "sounds": [
+   "beasts:reborn_king/rebirth"
+  ]
+ },
+ "entity.reborn_king.lance": {
+  "subtitle": "subtitles.entity.reborn_king.lance",
+  "sounds": [
+   "beasts:reborn_king/lance"
+  ]
+ },
+ "entity.reborn_king.thorn": {
+  "subtitle": "subtitles.entity.reborn_king.thorn",
+  "sounds": [
+   "beasts:reborn_king/thorn"
+  ]
+ },
+ "entity.reborn_king.beam": {
+  "subtitle": "subtitles.entity.reborn_king.beam",
+  "sounds": [
+   "beasts:reborn_king/beam"
+  ]
+ },
+ "entity.reborn_king.mace": {
+  "subtitle": "subtitles.entity.reborn_king.mace",
+  "sounds": [
+   "beasts:reborn_king/mace"
+  ]
+ },
+ "entity.reborn_king.wheel": {
+  "subtitle": "subtitles.entity.reborn_king.wheel",
+  "sounds": [
+   "beasts:reborn_king/wheel"
+  ]
+ },
+ "entity.reborn_king.fall": {
+  "subtitle": "subtitles.entity.reborn_king.fall",
+  "sounds": [
+   "beasts:reborn_king/fall"
+  ]
+ },
+ "entity.reborn_king.gather": {
+  "subtitle": "subtitles.entity.reborn_king.gather",
+  "sounds": [
+   "beasts:reborn_king/gather"
+  ]
+ },
+ "entity.reborn_king.last_beam": {
+  "subtitle": "subtitles.entity.reborn_king.last_beam",
+  "sounds": [
+   "beasts:reborn_king/last_beam"
+  ]
+ },
+ "entity.reborn_king.ring": {
+  "subtitle": "subtitles.entity.reborn_king.ring",
+  "sounds": [
+   "beasts:reborn_king/ring"
+  ]
+ },
+ "entity.reborn_king.beams": {
+  "subtitle": "subtitles.entity.reborn_king.beams",
+  "sounds": [
+   "beasts:reborn_king/beams"
+  ]
+ },
+ "hall.heartbeat": {
+  "subtitle": "subtitles.hall.heartbeat",
+  "sounds": [
+   "beasts:hall/heartbeat1",
+   "beasts:hall/heartbeat2"
+  ]
+ },
+ "hall.heart": {
+  "subtitle": "subtitles.hall.heart",
+  "sounds": [
+   "beasts:hall/heart"
+  ]
+ },
+ "hall.bounce": {
+  "subtitle": "subtitles.hall.bounce",
+  "sounds": [
+   "beasts:hall/bounce"
+  ]
+ },
+ "hall.creak": {
+  "subtitle": "subtitles.hall.creak",
+  "sounds": [
+   "beasts:hall/creak1",
+   "beasts:hall/creak2"
+  ]
+ },
+ "hall.roots": {
+  "subtitle": "subtitles.hall.roots",
+  "sounds": [
+   "beasts:hall/roots"
+  ]
+ },
+ "hall.branch": {
+  "subtitle": "subtitles.hall.branch",
+  "sounds": [
+   "beasts:hall/branch1",
+   "beasts:hall/branch2"
+  ]
+ },
+ "hall.split": {
+  "subtitle": "subtitles.hall.split",
+  "sounds": [
+   "beasts:hall/split"
+  ]
+ },
+ "hall.bloom": {
+  "subtitle": "subtitles.hall.bloom",
+  "sounds": [
+   "beasts:hall/bloom"
+  ]
+ },
+ "hall.heal": {
+  "subtitle": "subtitles.hall.heal",
+  "sounds": [
+   "beasts:hall/heal"
+  ]
+ },
+ "hall.fuse": {
+  "subtitle": "subtitles.hall.fuse",
+  "sounds": [
+   "beasts:hall/fuse"
+  ]
+ },
+ "hall.burst": {
+  "subtitle": "subtitles.hall.burst",
+  "sounds": [
+   "beasts:hall/burst"
+  ]
+ },
+ "hall.memory": {
+  "subtitle": "subtitles.hall.memory",
+  "sounds": [
+   "beasts:hall/memory"
+  ]
+ },
+ "hall.dawn": {
+  "subtitle": "subtitles.hall.dawn",
+  "sounds": [
+   "beasts:hall/dawn"
+  ]
+ },
+ "entity.rooted_fairy.idle": {
+  "subtitle": "subtitles.entity.rooted_fairy.idle",
+  "sounds": [
+   "beasts:rooted_fairy/idle1",
+   "beasts:rooted_fairy/idle2"
+  ]
+ },
+ "entity.rooted_fairy.awaken": {
+  "subtitle": "subtitles.entity.rooted_fairy.awaken",
+  "sounds": [
+   "beasts:rooted_fairy/awaken"
+  ]
+ },
+ "entity.rooted_fairy.hurt": {
+  "subtitle": "subtitles.entity.rooted_fairy.hurt",
+  "sounds": [
+   "beasts:rooted_fairy/hurt1",
+   "beasts:rooted_fairy/hurt2"
+  ]
+ },
+ "entity.rooted_fairy.lash": {
+  "subtitle": "subtitles.entity.rooted_fairy.lash",
+  "sounds": [
+   "beasts:rooted_fairy/lash"
+  ]
+ },
+ "entity.rooted_fairy.roots": {
+  "subtitle": "subtitles.entity.rooted_fairy.roots",
+  "sounds": [
+   "beasts:rooted_fairy/roots"
+  ]
+ },
+ "entity.rooted_fairy.scream": {
+  "subtitle": "subtitles.entity.rooted_fairy.scream",
+  "sounds": [
+   "beasts:rooted_fairy/scream"
+  ]
+ },
+ "entity.rooted_fairy.death": {
+  "subtitle": "subtitles.entity.rooted_fairy.death",
+  "sounds": [
+   "beasts:rooted_fairy/death"
+  ]
+ },
+ "entity.rooted_fairy.hum": {
+  "subtitle": "subtitles.entity.rooted_fairy.hum",
+  "sounds": [
+   "beasts:rooted_fairy/hum1",
+   "beasts:rooted_fairy/hum2"
+  ]
+ },
+ "forest.dead": {
+  "subtitle": "subtitles.forest.dead",
+  "sounds": [
+   {
+    "name": "beasts:forest/dead",
+    "stream": true
+   }
+  ]
+ },
+ "forest.alive": {
+  "subtitle": "subtitles.forest.alive",
+  "sounds": [
+   {
+    "name": "beasts:forest/alive",
+    "stream": true
+   }
+  ]
+ },
+ "forest.creak": {
+  "subtitle": "subtitles.forest.creak",
+  "sounds": [
+   "beasts:forest/creak1",
+   "beasts:forest/creak2",
+   "beasts:forest/creak3"
+  ]
+ },
+ "forest.hum": {
+  "subtitle": "subtitles.forest.hum",
+  "sounds": [
+   "beasts:forest/hum1",
+   "beasts:forest/hum2"
+  ]
+ },
+ "music.dead_fairy_forest": {
+  "sounds": [
+   {
+    "name": "beasts:music/dead_fairy_forest",
+    "stream": true,
+    "volume": 0.55
+   }
+  ]
+ },
+ "bell.appear": {
+  "subtitle": "subtitles.beasts.bell.appear",
+  "sounds": [
+   "beasts:bell/appear"
+  ]
+ },
+ "bell.vanish": {
+  "subtitle": "subtitles.beasts.bell.vanish",
+  "sounds": [
+   "beasts:bell/vanish"
+  ]
+ },
+ "voice.bell.meeting.stay_back.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_stay_back_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.tusks.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_tusks_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.name.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_name_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.home.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_home_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.letters.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_letters_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.too_late.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_too_late_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.shepherd.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_shepherd_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.ferrywoman.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_ferrywoman_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.footprints.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_footprints_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.ogres.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_ogres_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.everyone.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_everyone_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.song.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_song_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.trees.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_trees_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.waiting.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_waiting_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.their_king.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_their_king_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.meeting.nearby.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/meeting_nearby_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.door.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_door_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.alive.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_alive_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.not_late.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_not_late_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.hidden.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_hidden_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.leaving.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_leaving_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.blame.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_blame_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.our_people.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_our_people_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.skin.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_skin_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.vulkorath.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_vulkorath_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.rumour.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_rumour_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.strange.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_strange_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.eyes.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_eyes_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.thanks.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_thanks_en",
+    "stream": true
+   }
+  ]
+ },
+ "voice.bell.queen.i_will_go.en": {
+  "sounds": [
+   {
+    "name": "beasts:bell/queen_i_will_go_en",
+    "stream": true
+   }
+  ]
+ },
+ "music.fairy_forest": {
+  "sounds": [
+   {
+    "name": "beasts:music/fairy_forest",
+    "stream": true,
+    "volume": 0.55
+   }
+  ]
+ }
+}

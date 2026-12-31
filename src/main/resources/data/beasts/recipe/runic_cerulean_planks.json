@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "PPP",
+  "POP",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "item": "beasts:cerulean_planks"
+  },
+  "O": {
+   "item": "minecraft:gold_nugget"
+  }
+ },
+ "result": {
+  "id": "beasts:runic_cerulean_planks",
+  "count": 8
+ }
+}

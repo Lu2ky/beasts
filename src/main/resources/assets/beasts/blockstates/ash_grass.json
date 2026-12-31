@@ -1,0 +1,38 @@
+{
+ "variants": {
+  "alive=false": [
+   {
+    "model": "beasts:block/ash_grass"
+   },
+   {
+    "model": "beasts:block/ash_grass",
+    "y": 90
+   },
+   {
+    "model": "beasts:block/ash_grass",
+    "y": 180
+   },
+   {
+    "model": "beasts:block/ash_grass",
+    "y": 270
+   }
+  ],
+  "alive=true": [
+   {
+    "model": "minecraft:block/grass_block"
+   },
+   {
+    "model": "minecraft:block/grass_block",
+    "y": 90
+   },
+   {
+    "model": "minecraft:block/grass_block",
+    "y": 180
+   },
+   {
+    "model": "minecraft:block/grass_block",
+    "y": 270
+   }
+  ]
+ }
+}

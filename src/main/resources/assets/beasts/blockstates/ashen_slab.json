@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "type=bottom": {
+   "model": "beasts:block/ashen_slab"
+  },
+  "type=double": {
+   "model": "beasts:block/ashen_planks"
+  },
+  "type=top": {
+   "model": "beasts:block/ashen_slab_top"
+  }
+ }
+}

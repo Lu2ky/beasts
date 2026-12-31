@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "beasts:block/cerulean_log",
+  "side": "beasts:block/cerulean_log"
+ }
+}

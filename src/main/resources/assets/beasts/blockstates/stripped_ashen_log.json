@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "beasts:block/stripped_ashen_log_x"
+  },
+  "axis=y": {
+   "model": "beasts:block/stripped_ashen_log_y"
+  },
+  "axis=z": {
+   "model": "beasts:block/stripped_ashen_log_z"
+  }
+ }
+}

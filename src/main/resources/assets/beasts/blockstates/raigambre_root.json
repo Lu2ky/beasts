@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "sap=false": [
+   {
+    "model": "beasts:block/raigambre_root"
+   },
+   {
+    "model": "beasts:block/raigambre_root",
+    "y": 90
+   }
+  ],
+  "sap=true": {
+   "model": "beasts:block/raigambre_root_sap"
+  }
+ }
+}

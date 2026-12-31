@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " N ",
+  "SSS",
+  "P P"
+ ],
+ "key": {
+  "N": {
+   "item": "minecraft:netherite_ingot"
+  },
+  "S": {
+   "item": "minecraft:smooth_stone"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "result": {
+  "id": "beasts:sharpening_table",
+  "count": 1
+ }
+}

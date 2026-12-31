@@ -1,0 +1,132 @@
+{
+ "variants": {
+  "facing=north,pose=0,alive=false": {
+   "model": "beasts:block/ash_fairy_0",
+   "y": 0
+  },
+  "facing=north,pose=0,alive=true": {
+   "model": "beasts:block/ash_fairy_0_alive",
+   "y": 0
+  },
+  "facing=north,pose=1,alive=false": {
+   "model": "beasts:block/ash_fairy_1",
+   "y": 0
+  },
+  "facing=north,pose=1,alive=true": {
+   "model": "beasts:block/ash_fairy_1_alive",
+   "y": 0
+  },
+  "facing=north,pose=2,alive=false": {
+   "model": "beasts:block/ash_fairy_2",
+   "y": 0
+  },
+  "facing=north,pose=2,alive=true": {
+   "model": "beasts:block/ash_fairy_2_alive",
+   "y": 0
+  },
+  "facing=north,pose=3,alive=false": {
+   "model": "beasts:block/ash_fairy_3",
+   "y": 0
+  },
+  "facing=north,pose=3,alive=true": {
+   "model": "beasts:block/ash_fairy_3_alive",
+   "y": 0
+  },
+  "facing=east,pose=0,alive=false": {
+   "model": "beasts:block/ash_fairy_0",
+   "y": 90
+  },
+  "facing=east,pose=0,alive=true": {
+   "model": "beasts:block/ash_fairy_0_alive",
+   "y": 90
+  },
+  "facing=east,pose=1,alive=false": {
+   "model": "beasts:block/ash_fairy_1",
+   "y": 90
+  },
+  "facing=east,pose=1,alive=true": {
+   "model": "beasts:block/ash_fairy_1_alive",
+   "y": 90
+  },
+  "facing=east,pose=2,alive=false": {
+   "model": "beasts:block/ash_fairy_2",
+   "y": 90
+  },
+  "facing=east,pose=2,alive=true": {
+   "model": "beasts:block/ash_fairy_2_alive",
+   "y": 90
+  },
+  "facing=east,pose=3,alive=false": {
+   "model": "beasts:block/ash_fairy_3",
+   "y": 90
+  },
+  "facing=east,pose=3,alive=true": {
+   "model": "beasts:block/ash_fairy_3_alive",
+   "y": 90
+  },
+  "facing=south,pose=0,alive=false": {
+   "model": "beasts:block/ash_fairy_0",
+   "y": 180
+  },
+  "facing=south,pose=0,alive=true": {
+   "model": "beasts:block/ash_fairy_0_alive",
+   "y": 180
+  },
+  "facing=south,pose=1,alive=false": {
+   "model": "beasts:block/ash_fairy_1",
+   "y": 180
+  },
+  "facing=south,pose=1,alive=true": {
+   "model": "beasts:block/ash_fairy_1_alive",
+   "y": 180
+  },
+  "facing=south,pose=2,alive=false": {
+   "model": "beasts:block/ash_fairy_2",
+   "y": 180
+  },
+  "facing=south,pose=2,alive=true": {
+   "model": "beasts:block/ash_fairy_2_alive",
+   "y": 180
+  },
+  "facing=south,pose=3,alive=false": {
+   "model": "beasts:block/ash_fairy_3",
+   "y": 180
+  },
+  "facing=south,pose=3,alive=true": {
+   "model": "beasts:block/ash_fairy_3_alive",
+   "y": 180
+  },
+  "facing=west,pose=0,alive=false": {
+   "model": "beasts:block/ash_fairy_0",
+   "y": 270
+  },
+  "facing=west,pose=0,alive=true": {
+   "model": "beasts:block/ash_fairy_0_alive",
+   "y": 270
+  },
+  "facing=west,pose=1,alive=false": {
+   "model": "beasts:block/ash_fairy_1",
+   "y": 270
+  },
+  "facing=west,pose=1,alive=true": {
+   "model": "beasts:block/ash_fairy_1_alive",
+   "y": 270
+  },
+  "facing=west,pose=2,alive=false": {
+   "model": "beasts:block/ash_fairy_2",
+   "y": 270
+  },
+  "facing=west,pose=2,alive=true": {
+   "model": "beasts:block/ash_fairy_2_alive",
+   "y": 270
+  },
+  "facing=west,pose=3,alive=false": {
+   "model": "beasts:block/ash_fairy_3",
+   "y": 270
+  },
+  "facing=west,pose=3,alive=true": {
+   "model": "beasts:block/ash_fairy_3_alive",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_all",
+ "textures": {
+  "all": "beasts:block/fairy_blossom"
+ },
+ "render_type": "minecraft:cutout_mipped"
+}

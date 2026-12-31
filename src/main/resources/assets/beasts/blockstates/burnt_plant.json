@@ -1,0 +1,34 @@
+{
+ "variants": {
+  "plant=grass,alive=false": {
+   "model": "beasts:block/burnt_plant_grass"
+  },
+  "plant=grass,alive=true": {
+   "model": "minecraft:block/short_grass"
+  },
+  "plant=fern,alive=false": {
+   "model": "beasts:block/burnt_plant_fern"
+  },
+  "plant=fern,alive=true": {
+   "model": "minecraft:block/fern"
+  },
+  "plant=pink,alive=false": {
+   "model": "beasts:block/burnt_plant_pink"
+  },
+  "plant=pink,alive=true": {
+   "model": "minecraft:block/pink_tulip"
+  },
+  "plant=white,alive=false": {
+   "model": "beasts:block/burnt_plant_white"
+  },
+  "plant=white,alive=true": {
+   "model": "minecraft:block/white_tulip"
+  },
+  "plant=violet,alive=false": {
+   "model": "beasts:block/burnt_plant_violet"
+  },
+  "plant=violet,alive=true": {
+   "model": "minecraft:block/allium"
+  }
+ }
+}

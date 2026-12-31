@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "open=true,alive=true": {
+   "model": "beasts:block/raigambre_ore"
+  },
+  "open=false,alive=true": {
+   "model": "beasts:block/raigambre_ore_closed"
+  },
+  "alive=false": {
+   "model": "beasts:block/raigambre_ore_dormant"
+  }
+ }
+}

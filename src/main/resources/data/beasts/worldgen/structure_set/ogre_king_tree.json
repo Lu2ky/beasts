@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "beasts:ogre_king_tree",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 66,
+  "separation": 36,
+  "salt": 718254913
+ }
+}

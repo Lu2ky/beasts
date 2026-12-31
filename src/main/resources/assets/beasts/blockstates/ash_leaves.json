@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "flowering=false,dry=false,alive=false": {
+   "model": "beasts:block/ash_leaves"
+  },
+  "flowering=false,dry=false,alive=true": {
+   "model": "beasts:block/ash_leaves_alive"
+  },
+  "flowering=false,dry=true,alive=false": {
+   "model": "beasts:block/ash_leaves"
+  },
+  "flowering=false,dry=true,alive=true": {
+   "model": "beasts:block/ash_leaves_alive"
+  },
+  "flowering=true,dry=false,alive=false": {
+   "model": "beasts:block/ash_leaves"
+  },
+  "flowering=true,dry=false,alive=true": {
+   "model": "beasts:block/ash_leaves_flowering"
+  },
+  "flowering=true,dry=true,alive=false": {
+   "model": "beasts:block/ash_leaves"
+  },
+  "flowering=true,dry=true,alive=true": {
+   "model": "beasts:block/ash_leaves_flowering"
+  }
+ }
+}

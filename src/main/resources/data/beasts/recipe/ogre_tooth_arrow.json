@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "D",
+  "P",
+  "F"
+ ],
+ "key": {
+  "D": {
+   "item": "beasts:ogre_tooth"
+  },
+  "P": {
+   "item": "minecraft:stick"
+  },
+  "F": {
+   "item": "minecraft:feather"
+  }
+ },
+ "result": {
+  "id": "beasts:ogre_tooth_arrow",
+  "count": 6
+ }
+}

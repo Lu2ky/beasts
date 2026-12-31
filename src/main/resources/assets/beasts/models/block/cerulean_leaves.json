@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/leaves",
+ "textures": {
+  "all": "beasts:block/cerulean_leaves"
+ },
+ "render_type": "minecraft:cutout_mipped"
+}

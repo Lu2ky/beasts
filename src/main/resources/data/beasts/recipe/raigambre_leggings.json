@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "LRL",
+  "R R",
+  "L L"
+ ],
+ "key": {
+  "L": {
+   "item": "beasts:raigambre_ingot"
+  },
+  "R": {
+   "item": "beasts:raigambre_root"
+  }
+ },
+ "result": {
+  "id": "beasts:raigambre_leggings",
+  "count": 1
+ }
+}
