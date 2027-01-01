@@ -39,7 +39,7 @@ En Windows, usa `gradlew.bat`.
 
 ## Dónde está cada cosa
 
-La guía de carpetas y clases está en [docs/ESTRUCTURA.md](../docs/ESTRUCTURA.md).
+La guía de carpetas y clases está en [docs/ESTRUCTURA.md](../docs/ESTRUCTURA.md), y los diagramas UML en [docs/DIAGRAMAS.md](../docs/DIAGRAMAS.md).
 
 ## Créditos
 
